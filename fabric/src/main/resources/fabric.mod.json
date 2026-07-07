@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "ctcm",
+  "version": "${version}",
+  "name": "Cloudflare Tunnel Client Mod",
+  "description": "Connects Minecraft clients to Cloudflare Access protected dedicated servers through cloudflared.",
+  "authors": [
+    "isksss"
+  ],
+  "contact": {
+    "sources": "https://github.com/isksss/ctcm"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.isksss.ctcm.fabric.CtcmFabricClient"
+    ]
+  },
+  "mixins": [
+    "ctcm.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "1.20.1",
+    "java": ">=17"
+  }
+}

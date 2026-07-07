@@ -1,0 +1,7 @@
+{
+  "ctcm.connection_type": "Connection Type",
+  "ctcm.connection_type.direct": "Direct",
+  "ctcm.connection_type.cloudflare": "Cloudflare Tunnel",
+  "ctcm.error.connect_failed": "Cloudflare Tunnel connection failed",
+  "ctcm.error.invalid_host": "Cloudflare Tunnel addresses must be hostnames without a port."
+}

@@ -1,0 +1,7 @@
+{
+  "ctcm.connection_type": "接続方式",
+  "ctcm.connection_type.direct": "Direct",
+  "ctcm.connection_type.cloudflare": "Cloudflare Tunnel",
+  "ctcm.error.connect_failed": "Cloudflare Tunnel 接続に失敗しました",
+  "ctcm.error.invalid_host": "Cloudflare Tunnel のアドレスは port を含まない hostname のみにしてください。"
+}

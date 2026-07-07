@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "dev.isksss.ctcm.fabric.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "AddServerScreenMixin",
+    "ConnectScreenMixin",
+    "MinecraftClientMixin",
+    "ServerInfoMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
