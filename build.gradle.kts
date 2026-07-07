@@ -1,5 +1,5 @@
 group = "dev.isksss"
-version = "0.1.0-SNAPSHOT"
+version = providers.gradleProperty("mod_version").orElse("0.1.0-SNAPSHOT").get()
 
 subprojects {
     group = rootProject.group
