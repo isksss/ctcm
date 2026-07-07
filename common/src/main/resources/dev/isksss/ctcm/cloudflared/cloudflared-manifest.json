@@ -1,0 +1,40 @@
+{
+  "version": "2026.6.1",
+  "assets": [
+    {
+      "platform": "windows-x64",
+      "downloadUrl": "https://github.com/cloudflare/cloudflared/releases/download/2026.6.1/cloudflared-windows-amd64.exe",
+      "sha256": "5253e66f1f493c4e13539749f1aa86fd0c61e3072900fec29a44ba046a6d97e2",
+      "archiveType": "RAW",
+      "executablePath": "cloudflared.exe"
+    },
+    {
+      "platform": "linux-x64",
+      "downloadUrl": "https://github.com/cloudflare/cloudflared/releases/download/2026.6.1/cloudflared-linux-amd64",
+      "sha256": "5861a10a438fe8ddcfebb3b830f83966cbf193edafce0fe2eeb198fbae1f7a22",
+      "archiveType": "RAW",
+      "executablePath": "cloudflared"
+    },
+    {
+      "platform": "linux-arm64",
+      "downloadUrl": "https://github.com/cloudflare/cloudflared/releases/download/2026.6.1/cloudflared-linux-arm64",
+      "sha256": "59816ce9b16db71f5bc2a86d59b3632a96c8c3ee934bde2bc8641ee83a6070eb",
+      "archiveType": "RAW",
+      "executablePath": "cloudflared"
+    },
+    {
+      "platform": "macos-x64",
+      "downloadUrl": "https://github.com/cloudflare/cloudflared/releases/download/2026.6.1/cloudflared-darwin-amd64.tgz",
+      "sha256": "3f74d697045ecf56dd2fbeb42f59767ecdf4067c409d55f080563923e8a1bb32",
+      "archiveType": "TGZ",
+      "executablePath": "cloudflared"
+    },
+    {
+      "platform": "macos-arm64",
+      "downloadUrl": "https://github.com/cloudflare/cloudflared/releases/download/2026.6.1/cloudflared-darwin-arm64.tgz",
+      "sha256": "ae6ee90188ae5833c687ce937c3693e28403677607c06c65a2ff2b6a022f50e4",
+      "archiveType": "TGZ",
+      "executablePath": "cloudflared"
+    }
+  ]
+}
